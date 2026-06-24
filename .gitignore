@@ -1,0 +1,75 @@
+# ==============================================================================
+# 1. PYTHON BYTECODE & CACHE (Automatically generated runtime files)
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================================================================
+# 2. VIRTUAL ENVIRONMENTS (Local dependencies - do not commit)
+# ==============================================================================
+.venv/
+venv/
+ENV/
+env/
+target/
+
+# ==============================================================================
+# 3. ENV VARIABLES & SECRETS (Contains passwords, API keys, and tokens)
+# ==============================================================================
+.env
+.env.local
+*.secrets
+*.pem
+*.key
+
+# ==============================================================================
+# 4. DISTRIBUTION / PACKAGING (Build artifacts)
+# ==============================================================================
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================================================================
+# 5. TESTING & COVERAGE (Test reports and performance profiles)
+# ==============================================================================
+.htmlcov/
+.tox/
+.nosenv/
+.pytest_cache/
+.cache/
+htmlcov/
+.coverage
+.coverage.*
+.cprofile/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ==============================================================================
+# 6. IDEs & EDITORS (Optional: Keep user-specific configurations out of the repo)
+# ==============================================================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
