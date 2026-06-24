@@ -1,0 +1,54 @@
+from enum import Enum
+
+
+class Rol(str, Enum):
+    SOLICITANTE = "SOLICITANTE"
+    OPERADOR = "OPERADOR"
+    TECNICO = "TECNICO"
+    SUPERVISOR = "SUPERVISOR"
+
+
+class TipoRequerimiento(str, Enum):
+    INCIDENTE = "INCIDENTE"
+    SOLICITUD = "SOLICITUD"
+
+
+class EstadoRequerimiento(str, Enum):
+    NUEVO = "NUEVO"
+    ASIGNADO = "ASIGNADO"
+    EN_PROCESO = "EN_PROCESO"
+    RESUELTO = "RESUELTO"
+    REABIERTO = "REABIERTO"
+
+
+class NivelUrgenciaIncidente(str, Enum):
+    CRITICO = "CRITICO"
+    IMPORTANTE = "IMPORTANTE"
+    MENOR = "MENOR"
+
+
+class CategoriaIncidente(str, Enum):
+    SERVICIO_INACCESIBLE = "SERVICIO_INACCESIBLE"
+    BLOQUEO_SIM = "BLOQUEO_SIM"
+    PERDIDA_DESTRUCCION_EQUIPOS = "PERDIDA_DESTRUCCION_EQUIPOS"
+
+
+class CategoriaSolicitud(str, Enum):
+    ALTA_SERVICIO = "ALTA_SERVICIO"
+    BAJA_SERVICIO = "BAJA_SERVICIO"
+
+
+class TipoEvento(str, Enum):
+    CREACION = "CREACION"
+    ASIGNACION = "ASIGNACION"
+    REASIGNACION = "REASIGNACION"
+    DERIVACION = "DERIVACION"
+    COMENTARIO = "COMENTARIO"
+    RESOLUCION = "RESOLUCION"
+    REAPERTURA = "REAPERTURA"
+
+
+class TipoServicio(str, Enum):
+    TELEFONIA_CELULAR = "TELEFONIA_CELULAR"
+    INTERNET_BANDA_ANCHA = "INTERNET_BANDA_ANCHA"
+    TELEVISION = "TELEVISION"
