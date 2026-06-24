@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mi_proyecto"
+version = "0.1.0"
+description = "Un nuevo proyecto de Python"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Tu Nombre", email = "tu.email@example.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    # Agrega tus dependencias de producción aquí (ej. "requests>=2.31.0")
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.4.0",       # Linter y Formateador
+    "pytest>=8.0.0",     # Framework para pruebas (opcional)
+    "pyright",           # Comprobador de tipado
+]
+
+[tool.ruff]
+# Configuración global de Ruff
+target-version = "py310"
+line-length = 88
+
+# Excluir carpetas autogeneradas o virtuales
+exclude = [
+    ".git",
+    ".mypy_cache",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".venv",
+    "venv",
+    "dist",
+    "build",
+]
+
+[tool.ruff.lint]
+# Reglas que se van a aplicar
+select = [
+    "E",   # Errores de estilo (PEP8)
+    "W",   # Advertencias de estilo (PEP8)
+    "F",   # Errores lógicos (Pyflakes)
+    "I",   # Orden de importaciones (Isort)
+    "B",   # Previene bugs comunes (flake8-bugbear)
+    "UP",  # Sugiere actualizaciones de sintaxis moderna (pyupgrade)
+]
+ignore = []
+
+# Permitir autofijado para todas las reglas seleccionadas
+fixable = ["ALL"]
+unfixable = []
+
+[tool.ruff.format]
+# Configuración del formateador de código (estilo Black)
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.pyright]
+include = ["app", "tests"]
+exclude = ["venv"]
+pythonVersion = "3.10"
+typeCheckingMode = "strict"
