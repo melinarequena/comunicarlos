@@ -8,9 +8,9 @@ from app.domain.usuarios.usuario import Usuario
 
 class Tecnico(Usuario):
     @property
-    def rol (self) -> Rol :
+    def rol(self) -> Rol:
         return Rol.TECNICO
-    
+
     def __init__(
         self,
         id_usuario: str,
@@ -20,6 +20,7 @@ class Tecnico(Usuario):
         fecha_creacion: datetime,
         ultimo_acceso: datetime | None = None,
     ) -> None:
+        self.validar_email_corporativo(email)
         super().__init__(
             id_usuario=id_usuario,
             nombre_usuario=nombre_usuario,
